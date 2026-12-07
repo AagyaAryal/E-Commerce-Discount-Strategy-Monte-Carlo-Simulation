@@ -1,5 +1,7 @@
 # E-Commerce Discount Strategy — Monte Carlo Simulation
 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/AagyaAryal/E-Commerce-Discount-Strategy-Monte-Carlo-Simulation/blob/master/Monte_Carlo_Simulation_Evaluating_E_Commerce_Discount_Strategies_and_Profitability%20%282%29.ipynb)
+
 ## Project Overview
 
 This project investigates the impact of different e-commerce discount strategies on business profitability using Monte Carlo simulation. It models uncertainty in customer purchasing behavior, order values, and product returns to evaluate whether offering higher discounts generates greater profitability.
